@@ -1,0 +1,1 @@
+print("Hii, Iam ugiee and iam 21 years old, starting python from scratch")
