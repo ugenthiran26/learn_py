@@ -1,0 +1,3 @@
+Successfully created file usinfg with open() methodSuccessfully created file usinfg with open() method/nSuccessfully created file usinfg with open() method
+Successfully created file usinfg with open() method
+Successfully appended file using with open() method
